@@ -1,0 +1,20 @@
+{
+  "name": "platformdirs",
+  "package": "platformdirs",
+  "version": "1.0.0",
+  "title": "مكتبة platformdirs — مسارات النظام القياسية لكل منصة للغة APL",
+  "description": "مسارات النظام القياسية لكل منصة. كلمات عربية للغة APL تلف حزمة platformdirs.",
+  "entry": "platformdirs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "platformdirs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "platformdirs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-platformdirs"
+}
