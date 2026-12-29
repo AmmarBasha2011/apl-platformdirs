@@ -1,3 +1,5 @@
+Last updated: 2026-11-30
+
 # مكتبة platformdirs للغة APL
 
 مسارات النظام القياسية لكل منصة. كلمات عربية للغة APL تلف حزمة Python الحقيقية `platformdirs`.
